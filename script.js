@@ -7,3 +7,4 @@ let DiasRestantes = oxigenio / ConsumoBase;
 
 alert(`Relatorio de Marte: ${DiasRestantes.toFixed(0)} dias restantes`); 
 
+alert ("oie");
